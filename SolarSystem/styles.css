@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+#bg-container {
+  background-image: url(./images/galaxy.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 300px;
+  gap: 20px;
+}
+.btn {
+  width: 500px;
+  height: 250px;
+  /* background-color: rgb(206, 202, 202); */
+  background-color: transparent;
+  border: 10px solid white;
+  border-radius: 50px;
+  font-size: 50px;
+  color: white;
+}
+.container {
+  width: 3250px;
+  height: 3250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sun img {
+  width: 400px;
+  height: 400px;
+}
+.neptune {
+  width: 3250px;
+  height: 3250px;
+  position: relative;
+}
+.neptune > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.uranus {
+  width: calc(400px + 1425px * 7 / 4);
+  height: calc(400px + 1425px * 7 / 4);
+  position: relative;
+}
+.uranus > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.saturn {
+  width: calc(400px + 1425px * 3 / 2);
+  height: calc(400px + 1425px * 3 / 2);
+  position: relative;
+}
+.saturn > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.jupiter {
+  width: calc(400px + 1425px * 5 / 4);
+  height: calc(400px + 1425px * 5 / 4);
+  position: relative;
+}
+.jupiter > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.mars {
+  width: calc(400px + 1425px);
+  height: calc(400px + 1425px);
+  position: relative;
+}
+.mars > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.earth {
+  width: calc(400px + 1425px * 3 / 4);
+  height: calc(400px + 1425px * 3 / 4);
+  position: relative;
+}
+.earth > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.venus {
+  width: calc(400px + 1425px / 2);
+  height: calc(400px + 1425px / 2);
+  position: relative;
+}
+.venus > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+.mercury {
+  width: calc(400px + 1425px / 4);
+  height: calc(400px + 1425px / 4);
+  position: relative;
+}
+.mercury > img {
+  position: absolute;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+}
+
+.sun {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sun > img {
+  position: absolute;
+}
+.planet {
+  border-radius: 50%;
+  border: 3px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
